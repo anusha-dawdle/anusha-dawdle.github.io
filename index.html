@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anusha Garg</title>
+  <meta name="description" content="PhD in Cognitive Psychology, Founder of Dawdle AI, UX Researcher.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #ffffff;
+      color: #111827;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ── header ── */
+    header {
+      padding: 56px 0 32px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+    }
+
+    .tagline {
+      color: #6b7280;
+      font-size: 0.925rem;
+      margin-bottom: 22px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      font-size: 0.85rem;
+    }
+
+    .links a {
+      color: #374151;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .links a:hover { color: #2563eb; text-decoration: none; }
+
+    .links a::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #d1d5db;
+    }
+
+    .links a:first-child::before { display: none; }
+
+    /* ── sections ── */
+    section {
+      padding: 32px 0;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    section:last-of-type { border-bottom: none; }
+
+    h2 {
+      font-size: 0.675rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #9ca3af;
+      margin-bottom: 20px;
+    }
+
+    /* ── about ── */
+    .about-text {
+      font-size: 1rem;
+      line-height: 1.75;
+      color: #1f2937;
+    }
+
+    /* ── projects ── */
+    .project {
+      margin-bottom: 28px;
+    }
+
+    .project:last-child { margin-bottom: 0; }
+
+    .project-header {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 4px 10px;
+      margin-bottom: 8px;
+    }
+
+    .project-header h3 {
+      font-size: 0.975rem;
+      font-weight: 600;
+    }
+
+    .project-header .role {
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+
+    .project-header .year {
+      font-size: 0.8rem;
+      color: #9ca3af;
+      margin-left: auto;
+    }
+
+    .project p {
+      color: #4b5563;
+      font-size: 0.875rem;
+      line-height: 1.65;
+      margin-bottom: 6px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 10px;
+    }
+
+    .tag {
+      background: #f3f4f6;
+      color: #374151;
+      font-size: 0.73rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+
+    /* ── publications ── */
+    .pub {
+      margin-bottom: 16px;
+      font-size: 0.875rem;
+      color: #374151;
+      line-height: 1.65;
+    }
+
+    .pub:last-child { margin-bottom: 0; }
+
+    .pub em { color: #6b7280; }
+
+    .sub-section-label {
+      font-size: 0.775rem;
+      font-weight: 600;
+      color: #9ca3af;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin: 20px 0 12px;
+      padding-top: 16px;
+      border-top: 1px solid #f3f4f6;
+    }
+
+    .scholar-link {
+      margin-top: 18px;
+      font-size: 0.825rem;
+      color: #9ca3af;
+    }
+
+    /* ── education ── */
+    .edu-item {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      column-gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .edu-item:last-child { margin-bottom: 0; }
+
+    .edu-item h3 {
+      font-size: 0.925rem;
+      font-weight: 600;
+      grid-column: 1;
+    }
+
+    .edu-item .year {
+      font-size: 0.8rem;
+      color: #9ca3af;
+      grid-row: 1;
+      grid-column: 2;
+      white-space: nowrap;
+      padding-top: 2px;
+    }
+
+    .edu-item .degree {
+      font-size: 0.85rem;
+      color: #4b5563;
+      grid-column: 1 / -1;
+    }
+
+    .edu-item .note {
+      font-size: 0.8rem;
+      color: #9ca3af;
+      grid-column: 1 / -1;
+    }
+
+    /* ── skills ── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 100px 1fr;
+      gap: 10px 0;
+      align-items: baseline;
+    }
+
+    .skill-label {
+      font-size: 0.775rem;
+      font-weight: 600;
+      color: #9ca3af;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .skill-values {
+      font-size: 0.875rem;
+      color: #4b5563;
+    }
+
+    /* ── press ── */
+    .press-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .press-list li {
+      font-size: 0.875rem;
+      color: #374151;
+      line-height: 1.5;
+    }
+
+    .outlet { font-weight: 600; }
+
+    .press-note {
+      margin-top: 12px;
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+
+    /* ── footer ── */
+    footer {
+      padding: 28px 0;
+      font-size: 0.8rem;
+      color: #d1d5db;
+      text-align: center;
+    }
+
+    /* ── responsive ── */
+    @media (max-width: 580px) {
+      header { padding: 40px 0 28px; }
+      header h1 { font-size: 1.6rem; }
+
+      .project-header .year { margin-left: 0; }
+
+      .edu-item {
+        grid-template-columns: 1fr;
+      }
+      .edu-item .year {
+        grid-row: auto;
+        grid-column: 1;
+        margin-bottom: 2px;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 4px 0;
+      }
+
+      .skill-label { margin-top: 10px; }
+      .skill-label:first-child { margin-top: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Anusha Garg</h1>
+      <p class="tagline">PhD, Cognitive Psychology &nbsp;·&nbsp; Founder &amp; CEO, Dawdle AI &nbsp;·&nbsp; UX Researcher</p>
+      <nav class="links">
+        <a href="mailto:anushagarg@ucsb.edu">anushagarg@ucsb.edu</a>
+        <a href="https://www.linkedin.com/in/anudawdle/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=pIz17GIAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://www.thedawdleapp.com" target="_blank" rel="noopener">Dawdle App</a>
+        <a href="https://www.tiktok.com/@psych.phd" target="_blank" rel="noopener">TikTok @psych.phd</a>
+        <a href="https://github.com/anusha-dawdle" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+
+    <!-- ABOUT -->
+    <section>
+      <h2>About</h2>
+      <p class="about-text">
+        I'm a Behavior Scientist (PhD, UC Santa Barbara, June 2026) who studies motivation, habit change, procrastination, and the stream of consciousness. Alongside my research, I founded <a href="https://www.thedawdleapp.com" target="_blank" rel="noopener">Dawdle AI</a>—a science-backed iOS productivity app with 4,000+ users that translates my lab findings directly into product features. I sit at the intersection of cognitive science, UX research, and product building, and I've led cross-functional teams from research design through to engineering sprints and growth campaigns.
+      </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+      <h2>Projects</h2>
+
+      <div class="project">
+        <div class="project-header">
+          <h3><a href="https://www.thedawdleapp.com" target="_blank" rel="noopener">Dawdle AI</a></h3>
+          <span class="role">Founder &amp; CEO</span>
+          <span class="year">2024–present</span>
+        </div>
+        <p>iOS productivity app that gets you from doomscrolling to working in 30 seconds. Built on my procrastination research: the AI coach (Pebbles) is trained on 100+ academic papers, delivers evidence-based micro-interventions via voice chat, and integrates Screen Time app-blocking during focus sessions. Grew to 4,000+ users; 1,000+ downloads in the first two months.</p>
+        <p>Led a team of 4 engineers, 10 marketing students, and 15 campus ambassadors at UCSB. Ran 25+ user interviews per app version, BigQuery funnel analysis, and multi-platform growth campaigns (Reddit &gt;10k upvotes, TikTok series, IG reels). Coordinated national press coverage across 15+ outlets.</p>
+        <div class="tags">
+          <span class="tag">SwiftUI</span>
+          <span class="tag">Firebase</span>
+          <span class="tag">OpenAI API</span>
+          <span class="tag">WebRTC</span>
+          <span class="tag">Figma</span>
+          <span class="tag">BigQuery</span>
+          <span class="tag">UX Research</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-header">
+          <h3>Dawdly</h3>
+          <span class="role">Founder</span>
+          <span class="year">2025</span>
+        </div>
+        <p>Personal calendar web app built around the idea of giving people something to look forward to. Features hand-illustrated charm icons, a 24-hour time grid, drag-and-rotate event stickers, and Google Calendar import. Designed to sit alongside task-management tools as the calendar that makes you smile.</p>
+        <div class="tags">
+          <span class="tag">Next.js</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Tailwind CSS</span>
+          <span class="tag">Product Design</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section>
+      <h2>Research</h2>
+
+      <div class="pub">
+        <strong>Garg, A.</strong>, Shelat, S., &amp; Schooler, J.W. (2025). Now I feel like I'm going to get to it soon: A brief, scalable intervention for state procrastination. <em>BMC Psychology, 13</em>(1), 1158. <a href="https://doi.org/10.1186/s40359-025-03388-3" target="_blank" rel="noopener">doi:10.1186/s40359-025-03388-3</a>
+      </div>
+
+      <div class="pub">
+        <strong>Garg, A.</strong>, Shelat, S., Gross, M.E., Smallwood, J., Seli, P., Taxali, A., &amp; Schooler, J.W. (2025). Opening the black box: Think Aloud as a method to study the spontaneous stream of consciousness. <em>Consciousness &amp; Cognition.</em> <a href="https://doi.org/10.1016/j.concog.2025.103815" target="_blank" rel="noopener">doi:10.1016/j.concog.2025.103815</a>
+      </div>
+
+      <div class="pub">
+        <strong>Garg, A.</strong> (2015). <em>A Beautiful Dawn: The Life of a Hallucination.</em> Partridge Publishing India. <a href="https://www.barnesandnoble.com/w/a-beautiful-dawn-anusha-garg/1122928383" target="_blank" rel="noopener">Barnes &amp; Noble</a>
+      </div>
+
+      <p class="sub-section-label">Under Review</p>
+
+      <div class="pub">
+        <strong>Garg, A.</strong>, Gross, M.E., &amp; Schooler, J.W. (2025). Personality and the stream of consciousness: Evidence from Think Aloud and retrospective reports. <em>Under review at Journal of Research in Personality.</em>
+      </div>
+
+      <div class="pub">
+        <strong>Garg, A.</strong> &amp; Schooler, J.W. (2026). Breaking procrastination down: Differential effects of subtasking and reinforcement on engagement and persistence. <em>Under review at Personality and Individual Differences.</em>
+      </div>
+
+      <div class="pub">
+        <strong>Garg, A.</strong>, Shelat, S., &amp; Schooler, J.W. Almost there: Mindfulness and the intention–behavior gap in procrastination. <em>Under review at Mindfulness.</em>
+      </div>
+
+      <p class="sub-section-label">In Preparation</p>
+
+      <div class="pub">
+        <strong>Garg, A.</strong>, &amp; Schooler, J.W. Learned industriousness as an antidote to procrastination: A longitudinal study.
+      </div>
+
+      <div class="pub">
+        Shelat, S., <strong>Garg, A.</strong>, Clubb, A., Gross, M.E., Protzko, J., &amp; Schooler, J.W. Phantom hurdles in procrastination.
+      </div>
+
+      <div class="pub">
+        Osband, J., <strong>Garg, A.</strong>, Mayer, R.E., &amp; Schooler, J.W. Doodling as a lecture break intervention.
+      </div>
+
+      <div class="pub">
+        Johnson, E., <strong>Garg, A.</strong>, &amp; Schooler, J.W. Self-compassion as a procrastination intervention.
+      </div>
+
+      <div class="pub">
+        <strong>Garg, A.</strong>, &amp; Schooler, J.W. State procrastination: A systematic review.
+      </div>
+
+      <p class="scholar-link">Full list on <a href="https://scholar.google.com/citations?user=pIz17GIAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+      <h2>Education</h2>
+
+      <div class="edu-item">
+        <h3>University of California, Santa Barbara</h3>
+        <span class="year">2020–26</span>
+        <span class="degree">Ph.D., Cognition, Perception &amp; Cognitive Neuroscience</span>
+        <span class="note">Dissertation: From Dawdle to Done: Reinforcement Processes in Procrastination &nbsp;·&nbsp; Advisor: Jonathan Schooler, Ph.D.</span>
+      </div>
+
+      <div class="edu-item">
+        <h3>University of Michigan, Ann Arbor</h3>
+        <span class="year">2019–20</span>
+        <span class="degree">M.Sc., Cognition &amp; Cognitive Neuroscience (Accelerated)</span>
+        <span class="note">Advisor: Chandra Sekhar Sripada, M.D., Ph.D.</span>
+      </div>
+
+      <div class="edu-item">
+        <h3>University of Michigan, Ann Arbor</h3>
+        <span class="year">2016–19</span>
+        <span class="degree">B.Sc., Biopsychology, Cognition &amp; Neuroscience — Cum Laude, High Honors</span>
+        <span class="note">MCubed Scholars Fellowship ($4,000)</span>
+      </div>
+    </section>
+
+    <!-- TEACHING -->
+    <section>
+      <h2>Teaching</h2>
+      <p style="font-size:0.8rem;color:#6b7280;margin-bottom:16px;">Teaching Assistant, University of California, Santa Barbara &nbsp;·&nbsp; <em>Honorable Mention for Excellence in Teaching, 2024</em></p>
+      <div class="skills-grid" style="grid-template-columns: 1fr auto; row-gap: 8px;">
+        <span class="skill-values">PSY 10A: Research Methods</span>
+        <span class="skill-label" style="text-align:right;text-transform:none;letter-spacing:0;font-weight:400;color:#9ca3af;">2022, 2023, 2024, 2025</span>
+        <span class="skill-values">PSY 1: Introduction to Psychology</span>
+        <span class="skill-label" style="text-align:right;text-transform:none;letter-spacing:0;font-weight:400;color:#9ca3af;">2020, 2022, 2024, 2025</span>
+        <span class="skill-values">PSY 10B: Statistical Methods in Psychological &amp; Brain Sciences</span>
+        <span class="skill-label" style="text-align:right;text-transform:none;letter-spacing:0;font-weight:400;color:#9ca3af;">2023, 2025, 2026</span>
+        <span class="skill-values">PSY 108: Cognitive Psychology</span>
+        <span class="skill-label" style="text-align:right;text-transform:none;letter-spacing:0;font-weight:400;color:#9ca3af;">2024, 2025</span>
+        <span class="skill-values">PSY 120: Consciousness and Cognition</span>
+        <span class="skill-label" style="text-align:right;text-transform:none;letter-spacing:0;font-weight:400;color:#9ca3af;">2023</span>
+        <span class="skill-values">PSY 120L: Lab in Advanced Research Methods</span>
+        <span class="skill-label" style="text-align:right;text-transform:none;letter-spacing:0;font-weight:400;color:#9ca3af;">2021</span>
+        <span class="skill-values">PSY 121: Mindfulness</span>
+        <span class="skill-label" style="text-align:right;text-transform:none;letter-spacing:0;font-weight:400;color:#9ca3af;">2021</span>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-label">Code</span>
+        <span class="skill-values">SwiftUI, Firebase, SQL, R, Git/GitHub, BigQuery, Next.js, TypeScript, App Store Connect</span>
+
+        <span class="skill-label">AI / LLM</span>
+        <span class="skill-values">OpenAI API, Claude, prompt engineering, conversational UX design</span>
+
+        <span class="skill-label">Research</span>
+        <span class="skill-values">Experimental design, mixed methods, Think Aloud protocols, survey design, qualitative coding, statistical modeling, R, SPSS</span>
+
+        <span class="skill-label">Product</span>
+        <span class="skill-values">UX research, Figma, rapid prototyping, Firebase Analytics, A/B testing, user funnel analysis</span>
+      </div>
+    </section>
+
+    <!-- MEDIA -->
+    <section>
+      <h2>Media</h2>
+      <ul class="press-list">
+        <li><span class="outlet">CNBC</span> — Why these workers are chasing 1,000 rejections (2026) &nbsp;<a href="https://www.cnbc.com/2026/01/27/workers-try-1000-rejections-challenge-exposure-therapy-to-reach-goals.html" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">University of California</span> — A two-minute fix for procrastination (2025) &nbsp;<a href="https://www.universityofcalifornia.edu/news/two-minute-fix-procrastination" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">UCSB / The Current</span> — A two-minute fix for procrastination (2025) &nbsp;<a href="https://news.ucsb.edu/2025/022229/two-minute-fix-procrastination" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">KCBS Radio, San Francisco</span> — Interviewed on procrastination research and Dawdle (2025) &nbsp;<a href="https://www.audacy.com/stations/kcbsradio/shows/show-schedule?action=AUTOPLAY_FULL&actionContentId=101-365" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">Futurity</span> — A two-minute fix for procrastination (2025) &nbsp;<a href="https://www.futurity.org/procrastination-dawdle-ai-3305622-2/" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">MedicalXpress</span> — A two-minute fix for procrastination (2025) &nbsp;<a href="https://medicalxpress.com/news/2025-11-minute-procrastination.html" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">Infobae (Latin America)</span> — Cómo dejar de procrastinar en solo 2 minutos (2025) &nbsp;<a href="https://www.infobae.com/america/ciencia-america/2025/11/22/como-dejar-de-procrastinar-en-solo-2-minutos-la-tecnica-cientifica-que-aumenta-la-productividad/" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">Diario AS (Spain)</span> — Adiós a procrastinar: los dos pasos para dejar de postergar (2025) &nbsp;<a href="https://as.com/actualidad/sociedad/adios-a-procrastinar-los-dos-pasos-para-dejar-de-postergar-las-tareas-para-siempre-f202512-n/" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">elDiario.es (Spain)</span> — Cómo dejar de procrastinar: un estudio científico dice que es posible (2025) &nbsp;<a href="https://www.eldiario.es/consumoclaro/procrastinar-estudio-cientifico-dice-posible-conseguirlo-minutos_1_12794762.html" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">Der Standard (Austria)</span> — Neue Methode schlägt der Prokrastination ein Schnippchen (2025) &nbsp;<a href="https://www.derstandard.at/story/3000000297776/neue-methode-schlaegt-der-prokrastination-im-entscheidenden-moment-ein-schnippchen" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">Izvestia (Russia)</span> — Researchers have found a way to deal with procrastination in two minutes (2025) &nbsp;<a href="https://iz.ru/en/node/1995914" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">The Good Men Project</span> — 2 minute exercise can help you fight procrastination (2025) &nbsp;<a href="https://goodmenproject.com/featured-content/2-minute-exercise-can-help-you-fight-procrastination/" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">Diabetes UK</span> — Simple reflection exercises tackle procrastination (2025) &nbsp;<a href="https://www.diabetes.co.uk/news/2025/nov/simple-reflection-exercises-tackle-procrastination.html" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">ScienMag</span> — Brief, scalable fix for overcoming state procrastination (2025) &nbsp;<a href="https://scienmag.com/brief-scalable-fix-for-overcoming-state-procrastination/" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">NewlyInternetFounders</span> — Procrastination researcher built an app that gets you from doomscrolling to working in 30 seconds (2025) &nbsp;<a href="https://youtube.com/shorts/cd6tVoWXWBI?si=guTTYu_IXbsNHRqK" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">UCSB TV</span> — Interviewed about Dawdle and featured to UCSB student population (2025) &nbsp;<a href="https://www.instagram.com/reel/DRLVGPrAR9j/?igsh=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">UCSB</span> — Featured post about procrastination research and the Dawdle AI app (2025) &nbsp;<a href="https://www.instagram.com/reel/DRU2G2siUgu/?igsh=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener">↗</a></li>
+        <li><span class="outlet">Montecito Journal</span> — UCSB Researcher discusses how we access the conscious mind (2023) &nbsp;<a href="https://www.montecitojournal.net/2023/12/05/anusha-garg-ucsb-researcher-discusses-how-we-access-the-conscious-mind/" target="_blank" rel="noopener">↗</a></li>
+      </ul>
+    </section>
+
+    <footer>anushagarg@ucsb.edu</footer>
+
+  </div>
+</body>
+</html>
